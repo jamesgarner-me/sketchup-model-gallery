@@ -63,5 +63,24 @@
       { "group": "02 Merbau cladding", "label": "Merbau cladding" },
       { "group": "03 Merbau capping", "label": "Merbau capping" }
     ]
+  },
+  {
+    "id": "twin-ibc-wicking-bed",
+    "title": "Twin IBC Wicking Bed",
+    "description": "Twin IBC wicking bed with Merbau timber cladding.",
+    "glb": "/models/twin-ibc-wicking-bed.glb",
+    "thumbnail": "/thumbnails/twin-ibc-wicking-bed.webp",
+    "order": 4,
+    "camera": { "orbit": "30deg 65deg auto" },
+    "autoOrbit": true,
+    "explode": true,
+    "layers": [
+      { "group": "Treated pine sleepers | 2400 x 1000", "label": "Treated pine sleepers" },
+      { "group": "West IBC" },
+      { "group": "East IBC" },
+      { "group": "01 | 70 x 35 structural pine", "label": "Structural pine frame" },
+      { "group": "02 | Merbau boards", "label": "Merbau boards" },
+      { "group": "03 | Mitred Merbau 90 x 20", "label": "Mitred Merbau capping" }
+    ]
   }
 ]
